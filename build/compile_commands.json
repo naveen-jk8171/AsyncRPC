@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_server.dir/src/main.cpp.o -c /Users/naveen_jk8171/Desktop/final/src/main.cpp",
+  "file": "/Users/naveen_jk8171/Desktop/final/src/main.cpp",
+  "output": "CMakeFiles/rpc_server.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_server.dir/src/async_server.cpp.o -c /Users/naveen_jk8171/Desktop/final/src/async_server.cpp",
+  "file": "/Users/naveen_jk8171/Desktop/final/src/async_server.cpp",
+  "output": "CMakeFiles/rpc_server.dir/src/async_server.cpp.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_server.dir/src/backend.cpp.o -c /Users/naveen_jk8171/Desktop/final/src/backend.cpp",
+  "file": "/Users/naveen_jk8171/Desktop/final/src/backend.cpp",
+  "output": "CMakeFiles/rpc_server.dir/src/backend.cpp.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_server.dir/generated/rpc.grpc.pb.cc.o -c /Users/naveen_jk8171/Desktop/final/generated/rpc.grpc.pb.cc",
+  "file": "/Users/naveen_jk8171/Desktop/final/generated/rpc.grpc.pb.cc",
+  "output": "CMakeFiles/rpc_server.dir/generated/rpc.grpc.pb.cc.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_server.dir/generated/rpc.pb.cc.o -c /Users/naveen_jk8171/Desktop/final/generated/rpc.pb.cc",
+  "file": "/Users/naveen_jk8171/Desktop/final/generated/rpc.pb.cc",
+  "output": "CMakeFiles/rpc_server.dir/generated/rpc.pb.cc.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_client.dir/src/client.cpp.o -c /Users/naveen_jk8171/Desktop/final/src/client.cpp",
+  "file": "/Users/naveen_jk8171/Desktop/final/src/client.cpp",
+  "output": "CMakeFiles/rpc_client.dir/src/client.cpp.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_client.dir/generated/rpc.grpc.pb.cc.o -c /Users/naveen_jk8171/Desktop/final/generated/rpc.grpc.pb.cc",
+  "file": "/Users/naveen_jk8171/Desktop/final/generated/rpc.grpc.pb.cc",
+  "output": "CMakeFiles/rpc_client.dir/generated/rpc.grpc.pb.cc.o"
+},
+{
+  "directory": "/Users/naveen_jk8171/Desktop/final/build",
+  "command": "/usr/bin/c++ -DPROTOBUF_USE_DLLS -I/Users/naveen_jk8171/Desktop/final/generated -I/Users/naveen_jk8171/Desktop/final/src -isystem /opt/homebrew/include -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -arch arm64 -o CMakeFiles/rpc_client.dir/generated/rpc.pb.cc.o -c /Users/naveen_jk8171/Desktop/final/generated/rpc.pb.cc",
+  "file": "/Users/naveen_jk8171/Desktop/final/generated/rpc.pb.cc",
+  "output": "CMakeFiles/rpc_client.dir/generated/rpc.pb.cc.o"
+}
+]

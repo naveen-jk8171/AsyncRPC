@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package async_rpc;
+
+message sendMessage {
+    string message = 1;
+}
+
+message replyMessage {
+    string message = 1;
+    bool received = 2;
+}
+
+message streamRequest {
+    int32 start = 1;
+}
+
+message streamReply {
+    int32 current_number = 1;
+}
+
+message chatMessage {
+    string text = 1;
+}
+
+service RPCService {
+    rpc SendMessage (sendMessage) returns (replyMessage) {}
+    rpc StreamNumbers (streamRequest) returns (stream streamReply) {}
+    rpc ChatService (stream chatMessage) returns (stream chatMessage) {}
+}
+
+
+//command to compile this proto file
+
+// protoc \
+//   --proto_path=proto \
+//   --cpp_out=generated \
+//   --grpc_out=generated \
+//   --plugin=protoc-gen-grpc=$(which grpc_cpp_plugin) \
+//   proto/rpc.proto
